@@ -1,0 +1,100 @@
+Replit AI Agent Prompt: FHIR Resource Visualizer
+Objective: Create a visually engaging and interactive web application that helps users understand and explore FHIR (Fast Healthcare Interoperability Resources). The application should represent FHIR resources as a "town map," making it intuitive to navigate and learn.
+
+Core Concept: The FHIR Town
+
+Imagine a town where different types of buildings represent different FHIR resources. This "FHIR Town" should be the central metaphor for the application.
+
+Neighborhoods (Resource Groups): Group related resources into "neighborhoods." For example:
+
+Clinical Neighborhood: Patient, Observation, Condition, Procedure, MedicationRequest.
+
+Administrative Neighborhood: Encounter, Appointment, Location, Organization.
+
+Financial Neighborhood: Coverage, Claim, ExplanationOfBenefit.
+
+Buildings (Resources): Each building in a neighborhood represents a specific FHIR resource. The size or style of the building could represent the complexity or frequency of use of the resource.
+
+Floors/Rooms (Resource Elements): Clicking on a building (resource) should allow the user to "enter" it and see its internal structure. "Floors" or "rooms" within the building can represent the different data elements of the resource.
+
+Key Features:
+
+Interactive Town Map:
+
+Create a dynamic, zoomable, and pannable 2D map of "FHIR Town."
+
+Use engaging and fun animations. For example, when hovering over a neighborhood, it could light up. When clicking a building, it could have a fun opening animation.
+
+The map should be based on the FHIR Base Specification R4b.
+
+Resource Deep Dive:
+
+When a user clicks on a "building" (resource), a modal or a new view should open, providing a detailed look at that resource.
+
+This view should include:
+
+A clear, concise description of the resource and its purpose.
+
+A list of its elements, with explanations for each.
+
+Relationships to other resources (e.g., a Patient resource is referenced by an Observation resource). These could be visualized as "roads" or "pathways" connecting the buildings on the map.
+
+JSON Exploration Tool:
+
+Within the deep-dive view for each resource, embed an interactive JSON exploration tool.
+
+Provide a sample JSON object for the selected resource.
+
+The tool should allow users to:
+
+View the JSON in a collapsible tree structure.
+
+Visualize the JSON as an interactive graph (similar to JSON Crack or JSON Hero).
+
+Hover over elements to see data types and descriptions.
+
+Copy parts of the JSON data.
+
+Technical Stack Suggestions:
+
+Frontend Framework: React or Vue.js for building a dynamic and component-based UI.
+
+Visualization Library: D3.js or a similar library for creating the interactive town map and the JSON graph visualization.
+
+Styling: Use a modern CSS framework like Tailwind CSS for a clean and responsive design.
+
+JSON Explorer: Integrate an open-source library like json-viewer-js or build a custom component inspired by JSON Crack.
+
+Development Plan:
+
+Phase 1: The Map and Buildings:
+
+Design the layout of "FHIR Town," including neighborhoods and buildings.
+
+Implement the basic interactive map with zooming and panning.
+
+Create the building icons/representations for each resource.
+
+Phase 2: The Deep Dive:
+
+Implement the modal/view for displaying resource details.
+
+Populate this view with data for a few key resources (e.g., Patient, Observation).
+
+Phase 3: The JSON Explorer:
+
+Integrate the JSON exploration tool.
+
+Load sample JSON data for the selected resources.
+
+Phase 4: Polish and Expand:
+
+Add more resources to the town map.
+
+Refine animations and user interactions.
+
+Ensure the application is fully responsive and works well on different screen sizes.
+
+Final Output:
+
+A beautiful, interactive, and educational website that makes learning about FHIR resources an engaging and intuitive experience.
